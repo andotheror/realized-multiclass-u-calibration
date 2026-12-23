@@ -1,6 +1,6 @@
 # Realized Multiclass U-Calibration: Uniform Regret and a Three-Label Separation
 
-Can a forecaster control regret when the scoring rule is chosen after the predictions are observed, rather than fixed in advance?
+Can a forecaster control regret when the scoring rule is chosen after the predictions are observed, rather than fixed in advance? For any fixed number of labels greater than two, we give a forecaster with sublinear expected realized U-calibration over all bounded proper losses against nonanticipating adversaries. Optimal pseudo-U-calibration alone can coexist with linear realized regret even under independent uniform labels. We also quantify this gap for Dirichlet forecasting.
 
 [Read the paper](main.pdf) · [Abstract](https://andotheror.github.io/p/realized-multiclass-u-calibration-uniform-regret-and-a-three-label-separation.html) · [DOI: 10.5281/zenodo.25545070](https://doi.org/10.5281/zenodo.25545070)
 
